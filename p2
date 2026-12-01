@@ -1,0 +1,138 @@
+The following code snippet is to check if a number is divisible by 2
+
+a = 100 
+if(a % 2 == 0) :  
+    print(a," is even number")
+else :
+    print(a," is odd number")
+
+Q1.(lab exercise) Write a modified version of the code given above so that a message is printed only if the number is even.
+
+num = int(input("Enter a number: "))
+
+if num % 2 == 0:
+    print("The number is even")
+
+#Breaking out of a loop
+#The break statement can be used to halt and exit a loop
+
+count = 0
+
+l1 = [1,2,3,4,5,6,7,8]
+for x in l1:
+print("Hello World")
+count = count + 1
+if (count ==2):
+break
+print("I have existed the loop")
+
+Q.3 Modify the above program to print the first 2 even numbers from the list 
+
+number = [1,2,3,4,5,6,7,8]
+count = 0
+for num in number:
+  if(num % 2 == 0):
+    print(num)
+    count = count + 1
+  
+  if (count == 2):
+    break
+   
+Q4.(lab exercise) Pick the first 2 even numbers and last 2 odd numbers from the list "myl" and store the numbers in a new list and display the new list contents seperately to the user (Hint: Use append() function to add elements to a list)
+
+myl = [1,2,3,4,5,6,7,8]
+new_list = []
+count = 0
+
+for num in myl:
+  if num % 2 == 0:
+    new_list.append(num)
+    count = count + 1
+
+  if count == 4:
+    break
+
+#last 2 Odd number
+count = 0
+for num in reversed(myl):
+  if num % 2!=0:
+    new_list.append(num)
+    count = count + 1
+    if count ==2:
+      break
+
+print(new_list)
+
+Q.5 Print the last 2 odd numbers from the list myl (Note: Do not reverse the list or use a new list)
+
+myl = [1,2,3,4,5,6,7,8]
+odd=[]
+for i in myl:
+  if i%2==1:
+    odd.append(i)
+print(odd[-2:])
+
+print hello World 10 times
+# The While Loop
+count = 1
+while(count <=10) :
+    print("hello world")
+    count = count + 1
+
+Q6. What is the significance of incrementing the count variable? What will happen if you ignore this step?
+infinite loop 
+
+Q.7 print 5 hello world 
+count = 1
+while(count <=10):
+  print("Hello world")
+  count = count + 1
+
+  if count == 6:
+    break
+
+Q.8 print 1st 10 odd num
+
+count = 0
+num = 1
+
+while count < 10:
+  print(num)
+  num += 2
+  count += 1
+
+Q.9 Print sum of the 1st 50 natural numbers
+
+num = 1
+total =  0 
+
+while num <=50:
+total += num
+num += 1
+
+print("Sum of the 1st natural numbers is", total)
+
+Q.10 sum of the num from 555 to 1111
+num = 555
+total = 0
+
+while num <= 1111:
+  if num % 7 == 0:
+    total += num
+  num += 1
+print("Sum of number divisible ny 7", total)
+
+Q. 11 sum and the square of num from 1 to 10
+
+num = 1
+total = 0
+
+while num <= 10:
+  total += num ** 2
+  num += 1
+
+print("Sum of number:", total)
+
+
+
+
